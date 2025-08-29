@@ -1,0 +1,76 @@
+body {
+    background: linear-gradient(175deg, #F2E5BF, #257180);
+    /* Gradient background */
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.2);
+    /* Semi-transparent white */
+    backdrop-filter: blur(10px);
+    /* Frosted glass effect */
+    border-radius: 20px;
+    padding: 60px;
+    width: 400px;
+    display: flex;
+    flex-direction: row;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.form1-label {
+    color: #666;
+    background: linear-gradient(175deg, #F2E5BF, #257180);
+    text-align: center;
+    box-shadow: none;
+    /* Soft text color */
+}
+
+.form1 {
+    background: linear-gradient(175deg, #F2E5BF, #257180);
+    border: none;
+    border-radius: 20px;
+    padding: 15px;
+    margin-bottom: 10px;
+    /* text-align: center; */
+}
+
+.heading {
+    text-align: center;
+    color: darkslategrey;
+}
+
+
+.container-fluid {
+    padding: 30px;
+    width: 340px;
+    border: none;
+    text-decoration: none;
+}
+
+.button1 {
+    background-color: #44757e;
+    /* Custom blue color */
+    /* border-color: black; */
+    color: #F2E5BF;
+    font-size: 1.2em;
+    padding: 15px 20px;
+    border-radius: 100px;
+    /* Rounded corners */
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: linear-gradient(175deg, #F2E5BF, #257180);
+    transform: scale(.90)
+}
+
+.button {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
